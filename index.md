@@ -1,0 +1,110 @@
+---
+title: RaceTracker Privacy Policy
+---
+
+# RaceTracker Privacy Policy
+
+**Last updated:** November 9, 2026
+
+RaceTracker ("the app") is an Android app for keeping track of races you plan to run, have signed
+up for, or have finished. It is published by **Chris Pansing** ("we", "us").
+
+**The short version:** your races stay on your phone. We run no servers, have no accounts, and
+collect no data about you. The app contacts two outside services, a free weather service for
+forecasts and a free map service for the map behind an imported route. The details are below.
+
+## What the app stores on your device
+
+Everything you enter is saved in the app's private storage on your phone:
+
+- Race details: names, dates, start times, distances, places, websites and notes.
+- Results: finish times, pace, bib numbers and finishing places.
+- Packet pickup details.
+- Activities you add to a race: if you import a GPX file (a recorded run from a watch or phone app), the
+  app keeps a summary of it, not the file itself: the route as a simplified list of GPS coordinates, the
+  distance, times, elevation, heart-rate summary and split times. A route can show where you start and
+  finish, which may be near your home, so treat a backup file or a shared screenshot like any other
+  personal data. You can remove an activity from its race at any time.
+- Your settings, such as theme, units and reminder preferences.
+
+We never receive this information. You can edit or delete any race inside the app. Uninstalling the
+app removes it from your device.
+
+## Outside service 1: Open-Meteo (weather)
+
+To show weather forecasts, the app sends requests to [Open-Meteo](https://open-meteo.com/), a
+third-party weather service. A request contains only what is needed to look up the weather:
+
+- **Place search:** the place text you type into a race's location field, so the service can suggest
+  matching places.
+- **Forecasts and past weather:** the coordinates of a race's place and the race date.
+
+Like any internet request, it also reveals your device's IP address to Open-Meteo. The app does
+**not** send race names, notes, results, bib numbers, your settings, or any identifier for you or
+your device. The app never reads your phone's location; the coordinates come from the race place
+you chose, not from where you are.
+
+Open-Meteo handles those requests under its own terms and privacy policy:
+<https://open-meteo.com/en/terms>. All requests are sent over an encrypted (HTTPS) connection.
+
+## Outside service 2: OpenFreeMap (map pictures)
+
+When you open a race that has an imported activity, the app shows its route on a street map. The map
+comes from [OpenFreeMap](https://openfreemap.org/), which serves map data from [OpenStreetMap](https://www.openstreetmap.org/copyright).
+The app asks it for the map tiles covering the route's area, so OpenFreeMap can tell which part of the
+world was requested, which for a route near your home may be near your home. It also sees your device's IP address, as with any
+internet request. The app does **not** send the route itself, the race, or any identifier for you or your device. Map
+requests are sent over HTTPS, and recently viewed map pieces are cached on your device so they load faster. If you are offline, or the
+map can't load, the app shows the route on a plain background instead, and nothing is sent. OpenFreeMap's terms and
+privacy information are at <https://openfreemap.org/>. Races without an imported activity never contact it.
+
+## Backups and sharing, which you control
+
+- **Android backup.** If you have backup turned on in your phone's settings, Android may include the
+  app's data (your races, imported activities and settings) in your Google account backup, so it can be restored on a new
+  phone. This is handled by Google under your Google account settings, not by us. You can manage or
+  delete it in your Google account.
+- **Backup files.** The app can save your races, with their imported activities, to a file whenever you choose, in a place you pick,
+  and restore from a file you choose. You can also share a backup through Android's share sheet to an app you pick (for example Google Drive or\n  email); the app keeps a temporary copy in its private cache until the next time you share one. We never see these files, and what the app you\n  pick does with one is governed by that app's own policy.
+- **Sharing and calendar.** When you share a result image or add a race to your calendar, the app
+  hands it to the app you pick (a messaging app, your calendar). What that app does with it is
+  governed by that app's own policy.
+
+## Permissions
+
+- **Notifications:** to remind you about upcoming races, packet pickup and race morning. You can
+  decline this and everything else still works.
+- **Internet:** to reach Open-Meteo for weather and OpenFreeMap for the route map.
+- **Run at startup, keep the device awake briefly, network state:** used by Android's scheduler to
+  deliver your reminders on time, including after the phone restarts.
+
+The app does not request access to your location, contacts, photos, files, camera, microphone or
+calendar data. When you import an activity, you pick the file with Android's own file picker, which hands
+the app only the one file you chose.
+
+## What we do not do
+
+- No ads, and no advertising ID.
+- No analytics, tracking or crash-reporting services.
+- No accounts or sign-in.
+- We do not sell or share your data, because we do not have it.
+
+## Keeping and deleting your data
+
+Your data lives on your device until you delete it. Delete a race in the app to remove it, or
+uninstall the app to remove everything. Copies in a Google account backup or in files you saved
+yourself are separate; you can delete those where you stored them.
+
+## Children
+
+RaceTracker is not directed at children under 13, and we do not knowingly collect information from
+anyone.
+
+## Changes to this policy
+
+If we change how the app handles data, we will update this page and the date at the top. If a
+change is significant, we will say so in the app's release notes.
+
+## Contact
+
+Questions about this policy: **<racetracker03@gmail.com>**

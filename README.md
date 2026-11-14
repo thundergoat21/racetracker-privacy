@@ -1,13 +1,14 @@
 # RaceTracker Privacy Policy
 
-**Last updated:** November 9, 2026
+**Last updated:** November 14, 2026
 
 RaceTracker ("the app") is an Android app for keeping track of races you plan to run, have signed
 up for, or have finished. It is published by **Chris Pansing** ("we", "us").
 
 **The short version:** your races stay on your phone. We run no servers, have no accounts, and
 collect no data about you. The app contacts two outside services, a free weather service for
-forecasts and a free map service for the map behind an imported route. The details are below.
+forecasts and a free map service for the map behind an imported route, and its address search for
+a packet pickup place uses your phone's own address lookup. The details are below.
 
 ## What the app stores on your device
 
@@ -54,6 +55,18 @@ requests are sent over HTTPS, and recently viewed map pieces are cached on your 
 map can't load, the app shows the route on a plain background instead, and nothing is sent. OpenFreeMap's terms and
 privacy information are at <https://openfreemap.org/>. Races without an imported activity never contact it.
 
+## Your phone's address lookup (packet pickup address)
+
+When you type in a race's packet pickup address field, the app asks Android's built-in address lookup
+(its "geocoder") to suggest matching street addresses. The app has no server of its own for this: the
+text you typed is handed to the location service your phone uses, which on most phones is Google's, under
+that service's own terms and your Google account's settings. Only the text typed in that field is sent,
+after a short pause and once it is at least three characters long, and the app adds no name, race detail
+or identifier. If your phone has no such service, or you are offline, no suggestions appear and the address
+stays as you typed it. Picking a suggestion saves its coordinates on your device. The Navigate button hands
+the address, or those coordinates, to the maps app you choose, and what that app does with it is governed
+by its own policy.
+
 ## Backups and sharing, which you control
 
 - **Android backup.** If you have backup turned on in your phone's settings, Android may include the
@@ -61,7 +74,9 @@ privacy information are at <https://openfreemap.org/>. Races without an imported
   phone. This is handled by Google under your Google account settings, not by us. You can manage or
   delete it in your Google account.
 - **Backup files.** The app can save your races, with their imported activities, to a file whenever you choose, in a place you pick,
-  and restore from a file you choose. You can also share a backup through Android's share sheet to an app you pick (for example Google Drive or\n  email); the app keeps a temporary copy in its private cache until the next time you share one. We never see these files, and what the app you\n  pick does with one is governed by that app's own policy.
+  and restore from a file you choose. You can also share a backup through Android's share sheet to an app you pick (for example Google Drive or
+  email); the app keeps a temporary copy in its private cache until the next time you share one. We never see these files, and what the app you
+  pick does with one is governed by that app's own policy.
 - **Sharing and calendar.** When you share a result image or add a race to your calendar, the app
   hands it to the app you pick (a messaging app, your calendar). What that app does with it is
   governed by that app's own policy.
@@ -70,7 +85,7 @@ privacy information are at <https://openfreemap.org/>. Races without an imported
 
 - **Notifications:** to remind you about upcoming races, packet pickup and race morning. You can
   decline this and everything else still works.
-- **Internet:** to reach Open-Meteo for weather and OpenFreeMap for the route map.
+- **Internet:** to reach Open-Meteo for weather, OpenFreeMap for the route map, and your phone's address lookup for pickup addresses.
 - **Run at startup, keep the device awake briefly, network state:** used by Android's scheduler to
   deliver your reminders on time, including after the phone restarts.
 

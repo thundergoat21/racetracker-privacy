@@ -8,7 +8,8 @@ up for, or have finished. It is published by **Chris Pansing** ("we", "us").
 **The short version:** your races stay on your phone. We run no servers, have no accounts, and
 collect no data about you. The app contacts two outside services, a free weather service for
 forecasts and a free map service for the map behind an imported route, and its address search for
-a packet pickup place uses your phone's own address lookup. The details are below.
+a packet pickup place uses your phone's own address lookup, and the optional RaceTracker Pro upgrade is
+bought through Google Play. The details are below.
 
 ## What the app stores on your device
 
@@ -67,6 +68,16 @@ stays as you typed it. Picking a suggestion saves its coordinates on your device
 the address, or those coordinates, to the maps app you choose, and what that app does with it is governed
 by its own policy.
 
+## RaceTracker Pro purchases (Google Play)
+
+The app is free to download. RaceTracker Pro, an optional upgrade for weather and GPX import, is bought
+through Google Play, either as a yearly subscription or as a one-time purchase. Google handles the
+payment, your payment details, receipts, renewals and refunds, under Google's own terms and privacy
+policy. We never see your card or payment details, and we run no server or account system for purchases.
+The app asks Google Play only whether you own Pro and keeps that answer, and the date you started the
+free 14-day trial, on your device. The trial is tracked on your phone alone, without Google or us.
+You can manage or cancel a subscription in Google Play (Play Store > profile > Payments & subscriptions).
+
 ## Backups and sharing, which you control
 
 - **Android backup.** If you have backup turned on in your phone's settings, Android may include the
@@ -86,6 +97,7 @@ by its own policy.
 - **Notifications:** to remind you about upcoming races, packet pickup and race morning. You can
   decline this and everything else still works.
 - **Internet:** to reach Open-Meteo for weather, OpenFreeMap for the route map, and your phone's address lookup for pickup addresses.
+- **Billing (Google Play):** to let you buy or restore RaceTracker Pro through Google Play.
 - **Run at startup, keep the device awake briefly, network state:** used by Android's scheduler to
   deliver your reminders on time, including after the phone restarts.
 

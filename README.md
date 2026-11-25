@@ -1,12 +1,12 @@
 # RaceTracker Privacy Policy
 
-**Last updated:** November 14, 2026
+**Last updated:** November 25, 2026
 
 RaceTracker ("the app") is an Android app for keeping track of races you plan to run, have signed
 up for, or have finished. It is published by **Chris Pansing** ("we", "us").
 
 **The short version:** your races stay on your phone. We run no servers, have no accounts, and
-collect no data about you. The app contacts two outside services, a free weather service for
+collect no data about you. The app contacts two outside services, a weather service for
 forecasts and a free map service for the map behind an imported route, and its address search for
 a packet pickup place uses your phone's own address lookup, and the optional RaceTracker Pro upgrade is
 bought through Google Play. The details are below.
@@ -25,6 +25,10 @@ Everything you enter is saved in the app's private storage on your phone:
   personal data. You can remove an activity from its race at any time.
 - Your settings, such as theme, units and reminder preferences.
 
+The Calendar tab and the home-screen widgets (the next-race countdown and the month calendar) are drawn
+from this same stored information on your phone; they send nothing anywhere. A widget you place shows race
+names and dates on your home screen, where anyone who can see your screen can read them.
+
 We never receive this information. You can edit or delete any race inside the app. Uninstalling the
 app removes it from your device.
 
@@ -37,9 +41,11 @@ third-party weather service. A request contains only what is needed to look up t
   matching places.
 - **Forecasts and past weather:** the coordinates of a race's place and the race date.
 
-Like any internet request, it also reveals your device's IP address to Open-Meteo. The app does
-**not** send race names, notes, results, bib numbers, your settings, or any identifier for you or
-your device. The app never reads your phone's location; the coordinates come from the race place
+Like any internet request, it also reveals your device's IP address to Open-Meteo. The app version
+from Google Play also sends our Open-Meteo subscription key, which identifies the app to Open-Meteo,
+not you; it is the same for every user. The app does **not** send race names, notes, results, bib
+numbers, your settings, or any identifier for you or your device. The weather shown on the Calendar
+tab comes from these same forecasts; it does not make extra requests. The app never reads your phone's location; the coordinates come from the race place
 you chose, not from where you are.
 
 Open-Meteo handles those requests under its own terms and privacy policy:
@@ -99,10 +105,13 @@ You can manage or cancel a subscription in Google Play (Play Store > profile > P
 - **Internet:** to reach Open-Meteo for weather, OpenFreeMap for the route map, and your phone's address lookup for pickup addresses.
 - **Billing (Google Play):** to let you buy or restore RaceTracker Pro through Google Play.
 - **Run at startup, keep the device awake briefly, network state:** used by Android's scheduler to
-  deliver your reminders on time, including after the phone restarts.
+  deliver your reminders on time, including after the phone restarts, and to refresh the widgets each day.
+- **Wi-Fi state:** the map library checks whether you are connected before loading map pictures. It does
+  not scan for networks or use them to find where you are.
 
 The app does not request access to your location, contacts, photos, files, camera, microphone or
-calendar data. When you import an activity, you pick the file with Android's own file picker, which hands
+calendar data. (The app's own Calendar tab shows only the races you saved in RaceTracker; it never reads
+your phone's calendar.) When you import an activity, you pick the file with Android's own file picker, which hands
 the app only the one file you chose.
 
 ## What we do not do

@@ -1,6 +1,6 @@
 # RaceTracker Privacy Policy
 
-**Last updated:** November 25, 2026
+**Last updated:** December 5, 2026
 
 RaceTracker ("the app") is an Android app for keeping track of races you plan to run, have signed
 up for, or have finished. It is published by **Chris Pansing** ("we", "us").
@@ -25,6 +25,10 @@ Everything you enter is saved in the app's private storage on your phone:
   personal data. You can remove an activity from its race at any time.
 - Your settings, such as theme, units and reminder preferences.
 
+The app also looks at your phone's region setting, on the phone, to start the calendar's week on the
+usual day for where you live and, until you pick miles or kilometers yourself, to choose the units. The
+region is not stored or sent anywhere.
+
 The Calendar tab and the home-screen widgets (the next-race countdown and the month calendar) are drawn
 from this same stored information on your phone; they send nothing anywhere. A widget you place shows race
 names and dates on your home screen, where anyone who can see your screen can read them.
@@ -38,13 +42,14 @@ To show weather forecasts, the app sends requests to [Open-Meteo](https://open-m
 third-party weather service. A request contains only what is needed to look up the weather:
 
 - **Place search:** the place text you type into a race's location field, so the service can suggest
-  matching places.
+  matching places, and a language code (English, German or Spanish, from your phone's language; any other
+  language is sent as English) so place names come back in that language.
 - **Forecasts and past weather:** the coordinates of a race's place and the race date.
 
 Like any internet request, it also reveals your device's IP address to Open-Meteo. The app version
 from Google Play also sends our Open-Meteo subscription key, which identifies the app to Open-Meteo,
 not you; it is the same for every user. The app does **not** send race names, notes, results, bib
-numbers, your settings, or any identifier for you or your device. The weather shown on the Calendar
+numbers, your settings (other than that language code), or any identifier for you or your device. The weather shown on the Calendar
 tab comes from these same forecasts; it does not make extra requests. The app never reads your phone's location; the coordinates come from the race place
 you chose, not from where you are.
 

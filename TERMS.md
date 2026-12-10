@@ -1,6 +1,6 @@
 # RaceTracker Terms of Use
 
-**Last updated:** November 27, 2026
+**Last updated:** December 9, 2026
 
 These terms are the rules for using RaceTracker ("the app"), an Android app for keeping track of races you plan
 to run, have signed up for, or have finished. It is published by **Chris Pansing** ("we", "us"). By installing or
@@ -50,7 +50,8 @@ to race in the weather; check the race organizer's updates and official forecast
 ## RaceTracker Pro
 
 RaceTracker is free to download and use. **RaceTracker Pro** is an optional upgrade that adds weather (forecasts,
-weather alerts and place suggestions for a race's location) and GPX route import.
+weather alerts and place suggestions for a race's location) and GPX route import, whether you choose the file in the
+app or share it to RaceTracker from another app.
 
 - **Free trial:** you can try Pro free for 14 days, started from the Pro screen. No payment details are needed, and
   the trial doesn't turn into a paid plan by itself.
@@ -64,7 +65,8 @@ weather alerts and place suggestions for a race's location) and GPX route import
   you can contact us if something went wrong.
 - **What you keep:** if Pro ends, everything you already saved stays viewable, including imported routes and the
   recorded weather on finished races. Only the weather features (forecasts, weather alerts and place suggestions
-  for a race's location) and new GPX imports need Pro.
+  for a race's location) and new GPX imports need Pro. Without Pro, a file you share to RaceTracker is read and
+  shown, but it can't be added to a race.
 
 Pro bought through Google Play works in the copy of the app installed from Google Play. Copies installed from
 elsewhere (for example, from the project's GitHub page) can use the free trial, but Google Play may not complete a

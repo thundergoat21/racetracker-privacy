@@ -1,6 +1,6 @@
 # RaceTracker Privacy Policy
 
-**Last updated:** December 5, 2026
+**Last updated:** December 6, 2026
 
 RaceTracker ("the app") is an Android app for keeping track of races you plan to run, have signed
 up for, or have finished. It is published by **Chris Pansing** ("we", "us").
@@ -18,8 +18,8 @@ Everything you enter is saved in the app's private storage on your phone:
 - Race details: names, dates, start times, distances, places, websites and notes.
 - Results: finish times, pace, bib numbers and finishing places.
 - Packet pickup details.
-- Activities you add to a race: if you import a GPX file (a recorded run from a watch or phone app), the
-  app keeps a summary of it, not the file itself: the route as a simplified list of GPS coordinates, the
+- Activities you add to a race: if you import a GPX file (a recorded run from a watch or phone app), or share
+  one to RaceTracker from another app and choose its race, the app keeps a summary of it, not the file itself: the route as a simplified list of GPS coordinates, the
   distance, times, elevation, heart-rate summary and split times. A route can show where you start and
   finish, which may be near your home, so treat a backup file or a shared screenshot like any other
   personal data. You can remove an activity from its race at any time.
@@ -116,8 +116,9 @@ You can manage or cancel a subscription in Google Play (Play Store > profile > P
 
 The app does not request access to your location, contacts, photos, files, camera, microphone or
 calendar data. (The app's own Calendar tab shows only the races you saved in RaceTracker; it never reads
-your phone's calendar.) When you import an activity, you pick the file with Android's own file picker, which hands
-the app only the one file you chose.
+your phone's calendar.) When you import an activity, you either pick the file with Android's own file picker or share
+or open a file with RaceTracker from another app (for example your files app or Garmin Connect). Either way, Android
+hands the app only that one file, and the app keeps the summary described above, not the file itself.
 
 ## What we do not do
 

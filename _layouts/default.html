@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<!-- The Minimal theme's layout (pages-themes/minimal, CC0) without its GitHub links and theme credit, and with links
+     to the website, the privacy policy and the terms instead. -->
+<html lang="{{ site.lang | default: "en-US" }}">
+  <head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+{% seo %}
+    <link rel="stylesheet" href="{{ "/assets/css/style.css?v=" | append: site.github.build_revision | relative_url }}">
+    {% include head-custom.html %}
+  </head>
+  <body>
+    <div class="wrapper">
+      <header>
+        <h1><a href="{{ "/" | relative_url }}">{{ site.title }}</a></h1>
+        <p>{{ site.description }}</p>
+        <p class="view"><a href="https://racetracker.run/">racetracker.run</a></p>
+        <p><a href="{{ "/" | relative_url }}">Privacy policy</a><br><a href="{{ "/TERMS" | relative_url }}">Terms of use</a></p>
+      </header>
+      <section>
+
+      {{ content }}
+
+      </section>
+      <footer>
+        <p>Questions: <a href="mailto:racetracker03@gmail.com">racetracker03@gmail.com</a></p>
+      </footer>
+    </div>
+    <script src="{{ "/assets/js/scale.fix.js" | relative_url }}"></script>
+  </body>
+</html>

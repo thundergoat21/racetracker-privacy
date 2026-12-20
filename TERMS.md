@@ -25,7 +25,7 @@ listed in the app at Settings > Open-source licenses.
 ## Your information
 
 The races, results, notes and activities you enter are yours. They are stored on your phone, as the
-[Privacy Policy](https://github.com/thundergoat21/racetracker-privacy) explains; we never receive them.
+[Privacy Policy](https://racetracker.run/racetracker-privacy/) explains; we never receive them.
 
 Because your data is only on your phone (and in any backups you choose to make), **we can't recover it** if your
 phone is lost, reset or replaced, or if you uninstall the app. Use Settings > Backup to save a copy you keep.

@@ -1,6 +1,6 @@
 # RaceTracker Privacy Policy
 
-**Last updated:** December 6, 2026
+**Last updated:** December 22, 2026
 
 RaceTracker ("the app") is an Android app for keeping track of races you plan to run, have signed
 up for, or have finished. It is published by **Chris Pansing** ("we", "us").
@@ -9,7 +9,7 @@ up for, or have finished. It is published by **Chris Pansing** ("we", "us").
 collect no data about you. The app contacts two outside services, a weather service for
 forecasts and a free map service for the map behind an imported route, and its address search for
 a packet pickup place uses your phone's own address lookup, and the optional RaceTracker Pro upgrade is
-bought through Google Play. The details are below.
+bought through Google Play. The website, racetracker.run, counts visits without cookies. The details are below.
 
 ## What the app stores on your device
 
@@ -120,10 +120,19 @@ your phone's calendar.) When you import an activity, you either pick the file wi
 or open a file with RaceTracker from another app (for example your files app or Garmin Connect). Either way, Android
 hands the app only that one file, and the app keeps the summary described above, not the file itself.
 
+## The website
+
+The RaceTracker website, racetracker.run, counts visits with [Cloudflare Web Analytics](https://www.cloudflare.com/web-analytics/).
+When you open a page, your browser loads a small script from Cloudflare that reports the page you viewed, the page that
+linked to it, your browser and type of device, how long the page took to load, and the country your IP address is in.
+It sets no cookies, doesn't fingerprint your browser or follow you to other sites, and we see only totals, never who
+visited. Cloudflare handles this under its own privacy policy: <https://www.cloudflare.com/privacypolicy/>. A content
+or tracker blocker can stop the script, and the site works the same without it. The app sends nothing to Cloudflare.
+
 ## What we do not do
 
 - No ads, and no advertising ID.
-- No analytics, tracking or crash-reporting services.
+- No analytics, tracking or crash-reporting services in the app.
 - No accounts or sign-in.
 - We do not sell or share your data, because we do not have it.
 

@@ -1,6 +1,6 @@
 # RaceTracker Privacy Policy
 
-**Last updated:** December 22, 2026
+**Last updated:** December 24, 2026
 
 RaceTracker ("the app") is an Android app for keeping track of races you plan to run, have signed
 up for, or have finished. It is published by **Chris Pansing** ("we", "us").

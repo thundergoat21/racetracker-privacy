@@ -23,6 +23,8 @@ Everything you enter is saved in the app's private storage on your phone:
   distance, times, elevation, heart-rate summary and split times. A route can show where you start and
   finish, which may be near your home, so treat a backup file or a shared screenshot like any other
   personal data. You can remove an activity from its race at any time.
+- Pace plans: your goal time for a race and, if you add a course file, a summary of it: its name, length and
+  heights along the way, not the file or the map positions in it. You can remove a plan at any time.
 - Your settings, such as theme, units and reminder preferences.
 
 The app also looks at your phone's region setting, on the phone, to start the calendar's week on the
@@ -81,7 +83,7 @@ by its own policy.
 
 ## RaceTracker Pro purchases (Google Play)
 
-The app is free to download. RaceTracker Pro, an optional upgrade for weather and GPX import, is bought
+The app is free to download. RaceTracker Pro, an optional upgrade for weather, full pace plans and GPX import, is bought
 through Google Play, either as a yearly subscription or as a one-time purchase. Google handles the
 payment, your payment details, receipts, renewals and refunds, under Google's own terms and privacy
 policy. We never see your card or payment details, and we run no server or account system for purchases.

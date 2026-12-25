@@ -50,8 +50,9 @@ to race in the weather; check the race organizer's updates and official forecast
 ## RaceTracker Pro
 
 RaceTracker is free to download and use. **RaceTracker Pro** is an optional upgrade that adds weather (forecasts,
-weather alerts and place suggestions for a race's location) and GPX route import, whether you choose the file in the
-app or share it to RaceTracker from another app.
+weather alerts and place suggestions for a race's location), GPX route import, whether you choose the file in the
+app or share it to RaceTracker from another app, and full pace plans with a printable wristband. Without Pro you can
+make a pace plan and see its first 3 miles or kilometers.
 
 - **Free trial:** you can try Pro free for 14 days, started from the Pro screen. No payment details are needed, and
   the trial doesn't turn into a paid plan by itself.
@@ -63,9 +64,10 @@ app or share it to RaceTracker from another app.
   of the year you paid for.
 - **Refunds:** refunds are handled by Google Play under its refund policy. We can't issue refunds ourselves, but
   you can contact us if something went wrong.
-- **What you keep:** if Pro ends, everything you already saved stays viewable, including imported routes and the
-  recorded weather on finished races. Only the weather features (forecasts, weather alerts and place suggestions
-  for a race's location) and new GPX imports need Pro. Without Pro, a file you share to RaceTracker is read and
+- **What you keep:** if Pro ends, everything you already saved stays viewable, including imported routes, the
+  recorded weather on finished races, and pace plans you made or opened with Pro. Only the weather features (forecasts,
+  weather alerts and place suggestions for a race's location), new GPX imports, and making or changing full pace plans
+  need Pro. Without Pro, a file you share to RaceTracker is read and
   shown, but it can't be added to a race.
 
 Pro bought through Google Play works in the copy of the app installed from Google Play. Copies installed from

@@ -1,6 +1,6 @@
 # RaceTracker Privacy Policy
 
-**Last updated:** December 24, 2026
+**Last updated:** December 26, 2026
 
 RaceTracker ("the app") is an Android app for keeping track of races you plan to run, have signed
 up for, or have finished. It is published by **Chris Pansing** ("we", "us").
@@ -89,6 +89,8 @@ payment, your payment details, receipts, renewals and refunds, under Google's ow
 policy. We never see your card or payment details, and we run no server or account system for purchases.
 The app asks Google Play only whether you own Pro and keeps that answer, and the date you started the
 free 14-day trial, on your device. The trial is tracked on your phone alone, without Google or us.
+Google's billing library, which is part of the app, also sends Google technical logs about how it is
+working, such as whether a request succeeded or a connection failed; we don't receive them.
 You can manage or cancel a subscription in Google Play (Play Store > profile > Payments & subscriptions).
 
 ## Backups and sharing, which you control
@@ -134,7 +136,8 @@ or tracker blocker can stop the script, and the site works the same without it. 
 ## What we do not do
 
 - No ads, and no advertising ID.
-- No analytics, tracking or crash-reporting services in the app.
+- No analytics, tracking or crash-reporting services of our own in the app. Google's billing library sends
+  Google the technical logs described above.
 - No accounts or sign-in.
 - We do not sell or share your data, because we do not have it.
 

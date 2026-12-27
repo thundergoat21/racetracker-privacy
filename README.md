@@ -33,7 +33,8 @@ region is not stored or sent anywhere.
 
 The Calendar tab and the home-screen widgets (the next-race countdown and the month calendar) are drawn
 from this same stored information on your phone; they send nothing anywhere. A widget you place shows race
-names and dates on your home screen, where anyone who can see your screen can read them.
+details, such as names, dates, places and your goal time, on your home screen, where anyone who can see
+your screen can read them.
 
 We never receive this information. You can edit or delete any race inside the app. Uninstalling the
 app removes it from your device.
@@ -92,6 +93,14 @@ free 14-day trial, on your device. The trial is tracked on your phone alone, wit
 Google's billing library, which is part of the app, also sends Google technical logs about how it is
 working, such as whether a request succeeded or a connection failed; we don't receive them.
 You can manage or cancel a subscription in Google Play (Play Store > profile > Payments & subscriptions).
+
+## Reviews (Google Play)
+
+After you save a finish time, the app may occasionally ask Google Play to show its own review card.
+Leaving a review is optional. If you do, your rating and anything you write go to Google and appear
+publicly on Google Play, under Google's own terms and privacy policy; the app can't see them, or whether
+you left a review. The app keeps only the number of times it has asked and the date it last asked, on
+your device, so that it doesn't ask too often.
 
 ## Backups and sharing, which you control
 

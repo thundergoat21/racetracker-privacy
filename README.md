@@ -1,6 +1,6 @@
 # RaceTracker Privacy Policy
 
-**Last updated:** December 26, 2026
+**Last updated:** December 28, 2026
 
 RaceTracker ("the app") is an Android app for keeping track of races you plan to run, have signed
 up for, or have finished. It is published by **Chris Pansing** ("we", "us").
@@ -23,6 +23,9 @@ Everything you enter is saved in the app's private storage on your phone:
   distance, times, elevation, heart-rate summary and split times. A route can show where you start and
   finish, which may be near your home, so treat a backup file or a shared screenshot like any other
   personal data. You can remove an activity from its race at any time.
+- Past races you import: if you paste a list of races or choose a CSV file, the app reads it on your phone and shows
+  you the races before anything is saved. It keeps the races you add, not the list or the file. It reads your
+  clipboard only when you tap Paste.
 - Pace plans: your goal time for a race and, if you add a course file, a summary of it: its name, length and
   heights along the way, not the file or the map positions in it. You can remove a plan at any time.
 - Your settings, such as theme, units and reminder preferences.
@@ -46,7 +49,9 @@ third-party weather service. A request contains only what is needed to look up t
 
 - **Place search:** the place text you type into a race's location field, so the service can suggest
   matching places, and a language code (English, German or Spanish, from your phone's language; any other
-  language is sent as English) so place names come back in that language.
+  language is sent as English) so place names come back in that language. With RaceTracker Pro, the app also looks
+  up the place of a saved race this way when you didn't pick a suggestion, including races you imported, to get its
+  weather.
 - **Forecasts and past weather:** the coordinates of a race's place and the race date.
 
 Like any internet request, it also reveals your device's IP address to Open-Meteo. The app version
@@ -131,7 +136,8 @@ The app does not request access to your location, contacts, photos, files, camer
 calendar data. (The app's own Calendar tab shows only the races you saved in RaceTracker; it never reads
 your phone's calendar.) When you import an activity, you either pick the file with Android's own file picker or share
 or open a file with RaceTracker from another app (for example your files app or Garmin Connect). Either way, Android
-hands the app only that one file, and the app keeps the summary described above, not the file itself.
+hands the app only that one file, and the app keeps the summary described above, not the file itself. When you import
+past races from a CSV file, you pick it with the same file picker, and Android hands the app only that file.
 
 ## The website
 

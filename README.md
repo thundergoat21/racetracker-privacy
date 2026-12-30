@@ -157,6 +157,11 @@ It sets no cookies, doesn't fingerprint your browser or follow you to other site
 visited. Cloudflare handles this under its own privacy policy: <https://www.cloudflare.com/privacypolicy/>. A content
 or tracker blocker can stop the script, and the site works the same without it. The app doesn't use it; Cloudflare only runs the weather relay described above.
 
+From January 7, 2027, the home page also shows a [Product Hunt](https://www.producthunt.com/) badge with its live vote count.
+Your browser loads the badge's picture from Product Hunt when it comes into view, which reveals to Product Hunt your IP address, your browser and
+device type, and that you came from racetracker.run. Product Hunt handles this under its own privacy policy, and may set
+a cookie: <https://www.producthunt.com/legal#privacy>.
+
 ## What we do not do
 
 - No ads, and no advertising ID.

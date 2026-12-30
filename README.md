@@ -1,12 +1,12 @@
 # RaceTracker Privacy Policy
 
-**Last updated:** December 28, 2026
+**Last updated:** December 30, 2026
 
 RaceTracker ("the app") is an Android app for keeping track of races you plan to run, have signed
 up for, or have finished. It is published by **Chris Pansing** ("we", "us").
 
-**The short version:** your races stay on your phone. We run no servers, have no accounts, and
-collect no data about you. The app contacts two outside services, a weather service for
+**The short version:** your races stay on your phone. We have no accounts and
+collect no data about you. The app contacts two services, a small weather relay of ours for
 forecasts and a free map service for the map behind an imported route, and its address search for
 a packet pickup place uses your phone's own address lookup, and the optional RaceTracker Pro upgrade is
 bought through Google Play. The website, racetracker.run, counts visits without cookies. The details are below.
@@ -25,7 +25,12 @@ Everything you enter is saved in the app's private storage on your phone:
   personal data. You can remove an activity from its race at any time.
 - Past races you import: if you paste a list of races or choose a CSV file, the app reads it on your phone and shows
   you the races before anything is saved. It keeps the races you add, not the list or the file. It reads your
-  clipboard only when you tap Paste.
+  clipboard only when you tap Paste. You can also choose a file from Garmin Connect: your activity list, or the zip of
+  your account that Garmin sends you. The app reads it on your phone, without signing in to Garmin. From a zip, it uses
+  only the activity lists and skips everything else. It uses each run's name, type, date, distance, time and place, and
+  whether you marked it as a race, to suggest which were races. It also uses step rate and stride
+  length, only to tell miles from kilometers. It keeps only the races you add, not the file, your other
+  runs, or health details such as heart rate.
 - Pace plans: your goal time for a race and, if you add a course file, a summary of it: its name, length and
   heights along the way, not the file or the map positions in it. You can remove a plan at any time.
 - Your settings, such as theme, units and reminder preferences.
@@ -39,30 +44,33 @@ from this same stored information on your phone; they send nothing anywhere. A w
 details, such as names, dates, places and your goal time, on your home screen, where anyone who can see
 your screen can read them.
 
-We never receive this information. You can edit or delete any race inside the app. Uninstalling the
+We never receive this information, with one exception: to show weather, the app sends our weather relay a race's
+approximate place and its date, with nothing that says whose race it is (see the next section). You can edit or delete any race inside the app. Uninstalling the
 app removes it from your device.
 
-## Outside service 1: Open-Meteo (weather)
+## Outside service 1: our weather relay and Visual Crossing (weather)
 
-To show weather forecasts, the app sends requests to [Open-Meteo](https://open-meteo.com/), a
-third-party weather service. A request contains only what is needed to look up the weather:
+To show weather, the app asks a small relay of ours at weather.racetracker.run, which runs on
+[Cloudflare](https://www.cloudflare.com/). The relay asks [Visual Crossing](https://www.visualcrossing.com/), a
+third-party weather service, and passes the answer back. A request contains only what is needed to look up the weather:
+the coordinates of a race's place, rounded to about 1 km, and the race date.
 
-- **Place search:** the place text you type into a race's location field, so the service can suggest
-  matching places, and a language code (English, German or Spanish, from your phone's language; any other
-  language is sent as English) so place names come back in that language. With RaceTracker Pro, the app also looks
-  up the place of a saved race this way when you didn't pick a suggestion, including races you imported, to get its
-  weather.
-- **Forecasts and past weather:** the coordinates of a race's place and the race date.
+Like any internet request, it also reveals your device's IP address to Cloudflare, which handles it under its own
+[privacy policy](https://www.cloudflare.com/privacypolicy/). The relay doesn't store your IP address or pass it on to
+Visual Crossing. It does keep the weather it was given for a place and day, so that it can answer the next request for
+the same place and day itself; nothing in that says who asked. Visual Crossing sees requests from the relay, not from you.
 
-Like any internet request, it also reveals your device's IP address to Open-Meteo. The app version
-from Google Play also sends our Open-Meteo subscription key, which identifies the app to Open-Meteo,
-not you; it is the same for every user. The app does **not** send race names, notes, results, bib
-numbers, your settings (other than that language code), or any identifier for you or your device. The weather shown on the Calendar
-tab comes from these same forecasts; it does not make extra requests. The app never reads your phone's location; the coordinates come from the race place
-you chose, not from where you are.
+The app does **not** send race names, notes, results, bib numbers, your settings, or any identifier for you or your
+device. The weather shown on the Calendar tab comes from these same forecasts; it does not make extra requests. The app
+never reads your phone's location; the coordinates come from the race place you chose, not from where you are.
 
-Open-Meteo handles those requests under its own terms and privacy policy:
-<https://open-meteo.com/en/terms>. All requests are sent over an encrypted (HTTPS) connection.
+**Finding a place:** when you type a race's location, the app suggests places using your phone's own address lookup, the
+same one as for packet pickup addresses (see below). With RaceTracker Pro, it also looks up the place of a saved race
+this way when you didn't pick a suggestion, including races you imported, to get its weather. If you import races from
+Garmin, the place can be the town Garmin gave the run.
+
+App versions before 1.12.0 used [Open-Meteo](https://open-meteo.com/en/terms) for weather and for finding places, and
+contacted it directly. All requests are sent over an encrypted (HTTPS) connection.
 
 ## Outside service 2: OpenFreeMap (map pictures)
 
@@ -125,7 +133,7 @@ your device, so that it doesn't ask too often.
 
 - **Notifications:** to remind you about upcoming races, packet pickup and race morning. You can
   decline this and everything else still works.
-- **Internet:** to reach Open-Meteo for weather, OpenFreeMap for the route map, and your phone's address lookup for pickup addresses.
+- **Internet:** to reach our weather relay for weather, OpenFreeMap for the route map, and your phone's address lookup for pickup addresses.
 - **Billing (Google Play):** to let you buy or restore RaceTracker Pro through Google Play.
 - **Run at startup, keep the device awake briefly, network state:** used by Android's scheduler to
   deliver your reminders on time, including after the phone restarts, and to refresh the widgets each day.
@@ -137,7 +145,8 @@ calendar data. (The app's own Calendar tab shows only the races you saved in Rac
 your phone's calendar.) When you import an activity, you either pick the file with Android's own file picker or share
 or open a file with RaceTracker from another app (for example your files app or Garmin Connect). Either way, Android
 hands the app only that one file, and the app keeps the summary described above, not the file itself. When you import
-past races from a CSV file, you pick it with the same file picker, and Android hands the app only that file.
+past races from a CSV or Garmin file, you pick it with the same file picker, and Android hands the app only the files you
+pick.
 
 ## The website
 
@@ -146,7 +155,7 @@ When you open a page, your browser loads a small script from Cloudflare that rep
 linked to it, your browser and type of device, how long the page took to load, and the country your IP address is in.
 It sets no cookies, doesn't fingerprint your browser or follow you to other sites, and we see only totals, never who
 visited. Cloudflare handles this under its own privacy policy: <https://www.cloudflare.com/privacypolicy/>. A content
-or tracker blocker can stop the script, and the site works the same without it. The app sends nothing to Cloudflare.
+or tracker blocker can stop the script, and the site works the same without it. The app doesn't use it; Cloudflare only runs the weather relay described above.
 
 ## What we do not do
 
@@ -154,7 +163,8 @@ or tracker blocker can stop the script, and the site works the same without it. 
 - No analytics, tracking or crash-reporting services of our own in the app. Google's billing library sends
   Google the technical logs described above.
 - No accounts or sign-in.
-- We do not sell or share your data, because we do not have it.
+- We do not sell your data. All we receive is a race's approximate place and date for the weather, which the relay passes
+  to Visual Crossing as described above.
 
 ## Keeping and deleting your data
 

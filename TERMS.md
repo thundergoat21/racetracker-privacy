@@ -1,6 +1,6 @@
 # RaceTracker Terms of Use
 
-**Last updated:** December 9, 2026
+**Last updated:** December 30, 2026
 
 These terms are the rules for using RaceTracker ("the app"), an Android app for keeping track of races you plan
 to run, have signed up for, or have finished. It is published by **Chris Pansing** ("we", "us"). By installing or
@@ -25,7 +25,8 @@ listed in the app at Settings > Open-source licenses.
 ## Your information
 
 The races, results, notes and activities you enter are yours. They are stored on your phone, as the
-[Privacy Policy](https://racetracker.run/racetracker-privacy/) explains; we never receive them.
+[Privacy Policy](https://racetracker.run/racetracker-privacy/) explains. All we receive is a race's
+approximate place and date, to look up its weather.
 
 Because your data is only on your phone (and in any backups you choose to make), **we can't recover it** if your
 phone is lost, reset or replaced, or if you uninstall the app. Use Settings > Backup to save a copy you keep.
@@ -41,7 +42,7 @@ for yourself, and listen to your body. **You take part at your own risk.**
 
 ## Weather, maps and addresses
 
-The app shows information from outside services: weather from [Open-Meteo](https://open-meteo.com/), maps from
+The app shows information from outside services: weather from [Visual Crossing](https://www.visualcrossing.com/), maps from
 [OpenFreeMap](https://openfreemap.org/) using [OpenStreetMap](https://www.openstreetmap.org/copyright) data, and
 address suggestions from your phone's own address lookup. This information can be late, incomplete, wrong or
 unavailable, and the services can change or stop. Don't rely on it for safety decisions, such as whether it is safe
@@ -54,8 +55,8 @@ weather alerts and place suggestions for a race's location), GPX route import, w
 app or share it to RaceTracker from another app, and full pace plans with a printable wristband. Without Pro you can
 make a pace plan and see its first 3 miles or kilometers.
 
-- **Free trial:** you can try Pro free for 14 days, started from the Pro screen. No payment details are needed, and
-  the trial doesn't turn into a paid plan by itself.
+- **Free trial:** you can try Pro free for 14 days, started from the Pro screen or when the app offers it after
+  you add a race. No payment details are needed, and the trial doesn't turn into a paid plan by itself.
 - **Buying Pro:** after the trial, you can buy a **yearly subscription** or a **one-time lifetime purchase**,
   through Google Play. Google Play shows the price before you pay, handles the payment, and applies its own
   [terms of service](https://play.google.com/about/play-terms/).
